@@ -1,61 +1,170 @@
-# Informativa sulla Privacy – OffSwitch
+# Informativa sulla privacy di OffSwitch
 
-**Ultimo aggiornamento:** 17 dicembre 2026
+Ultimo aggiornamento: 26 dicembre 2026
 
-La presente informativa descrive come l'applicazione Android **OffSwitch** ("l'App"), sviluppata da **[Antonio Argentieri]**, gestisce i dati degli utenti.
+Titolare: Antonio Argentieri — contatto: antonioarg_dev@outlook.it
 
-## 1. Architettura 100% locale e assenza di raccolta dati
-OffSwitch è progettata secondo il principio *privacy-first* e funziona **interamente in locale** sul dispositivo dell'utente.
-- Non è richiesta alcuna registrazione o creazione di account.
-- Non utilizziamo server esterni, cloud proprietari o sistemi di intelligenza artificiale.
-- Non raccogliamo, non trasmettiamo, non vendiamo né condividiamo dati personali o di utilizzo con terze parti.
+## In breve
 
-## 2. Dati salvati sul dispositivo
-I seguenti dati vengono creati e salvati esclusivamente nel database locale del telefono dell'utente (e possono essere esportati o eliminati manualmente dall'utente in qualsiasi momento tramite la funzione di backup locale o disinstallando l'App):
-- Orari di lavoro e budget orario impostati.
-- Elenco delle app selezionate per lo Scudo Notifiche e relative regole di filtro.
-- Attività personali, rituali di chiusura e pensieri parcheggiati inseriti dall'utente.
+OffSwitch funziona sul tuo telefono. Non richiede un account OffSwitch, non ha server e non
+contiene pubblicità né strumenti di analisi dello sviluppatore. Le tue giornate, le note, le
+app scelte e le notifiche non vengono inviate allo sviluppatore, che non può vederle.
 
-## 3. Permessi Android utilizzati
-- **Accesso alle notifiche (`NotificationListenerService`):** utilizzato esclusivamente in locale sul dispositivo, su attivazione volontaria dell'utente, per silenziare o filtrare le notifiche lavorative negli orari scelti. Il contenuto delle notifiche viene elaborato in tempo reale solo nella memoria temporanea (RAM) per applicare eventuali filtri impostati dall'utente e non viene mai salvato su disco né inviato all'esterno.
-- **Allarmi e notifiche (`AlarmManager` / `POST_NOTIFICATIONS`):** utilizzati per inviare puntualmente gli avvisi di fine giornata, il riepilogo del tempo extra e il richiamo mattutino dei pensieri parcheggiati.
-- **Ottimizzazione batteria:** l'App può guidare l'utente a verificare le impostazioni di risparmio energetico del dispositivo per garantire l'affidabilità degli avvisi orari.
+L'unico servizio esterno è Google Play, usato per l'acquisto facoltativo di OffSwitch Pro.
 
-## 4. Acquisti in-app (OffSwitch Pro)
-Eventuali abbonamenti o acquisti una tantum vengono gestiti esclusivamente tramite **Google Play Billing**. Lo sviluppatore non riceve né memorizza i dati della carta di pagamento dell'utente.
+## Dati salvati sul tuo dispositivo
 
-## 5. Contatti
-Per qualsiasi domanda o chiarimento sulla presente informativa sulla privacy, puoi contattare lo sviluppatore all'indirizzo:
-**antonioarg_dev@outlook.it**
+L'app salva nella propria memoria privata:
+
+- le impostazioni: orari, giorni lavorativi, ferie e festività, budget settimanale, tolleranza;
+- il registro delle giornate: orari di inizio e fine, ore lavorate e pause;
+- ciò che scrivi nel rituale di chiusura: cose portate a termine, attività in sospeso e
+  prima azione del giorno dopo;
+- le attività del tempo libero che inserisci e quelle che scegli;
+- l'elenco delle app che indichi come «di lavoro».
+
+## Accesso alle notifiche
+
+Lo scudo notifiche è facoltativo e si attiva solo se concedi a OffSwitch l'accesso alle notifiche
+nelle impostazioni di Android. Questo accesso permette tecnicamente di ricevere le notifiche di
+tutte le app. OffSwitch ne usa soltanto:
+
+- il nome dell'app che invia la notifica;
+- il suo identificativo tecnico;
+- il tipo (per esempio chiamata o sveglia) e se indica un'attività in corso.
+
+Di norma il contenuto delle notifiche (titolo, testo, mittente, allegati) **non viene letto, salvato
+né trasmesso**. Fa eccezione una funzione facoltativa di OffSwitch Pro, i filtri per le app «miste»:
+solo se la attivi, OffSwitch confronta il titolo e il testo delle notifiche delle app che hai indicato
+con le persone e le parole che hai scritto tu. Il confronto avviene sul telefono, in memoria: il testo
+non viene salvato né trasmesso. Le persone e le parole che scrivi restano sul telefono.
+Gli identificativi tecnici delle notifiche posticipate restano sul telefono e servono solo a farle
+ricomparire. Puoi revocare l'accesso in qualsiasi momento dalle impostazioni di Android.
+
+## Acquisti (OffSwitch Pro)
+
+Gli acquisti sono gestiti da Google Play. Per questo l'app include la libreria Google Play Billing,
+che richiede il permesso di accesso a Internet e può inviare a Google dati tecnici sul
+funzionamento degli acquisti. Il pagamento avviene tramite Google: OffSwitch non riceve i dati
+della carta né altri dati di pagamento. L'app conserva sul telefono solo l'informazione che Pro
+è attivo. Il trattamento da parte di Google segue la
+[sua informativa sulla privacy](https://policies.google.com/privacy).
+
+## Elenco delle app installate
+
+Per farti scegliere le app di lavoro, OffSwitch legge l'elenco delle app avviabili presenti sul
+telefono. L'elenco non viene salvato né trasmesso: restano memorizzate solo le app che selezioni.
+
+## Altri permessi
+
+- **Notifiche:** per avvisarti quando è ora di staccare.
+- **Allarmi precisi:** per inviare gli avvisi all'orario giusto.
+- **Avvio del dispositivo:** per riprogrammare gli avvisi dopo un riavvio.
+- **Internet, stato della rete e acquisti:** richiesti dalla libreria Google Play Billing.
+- **Attività in background e riattivazione:** richiesti dalle librerie Android usate dal widget.
+
+## Condivisione, backup e cancellazione
+
+OffSwitch non vende i tuoi dati e non trasmette a terzi quanto registri nell'app.
+
+Il backup automatico nel cloud è disattivato. Se passi a un nuovo telefono con lo strumento di
+trasferimento di Android o del produttore, i dati dell'app potrebbero essere copiati sul nuovo
+dispositivo.
+
+Puoi esportare i tuoi dati in un file (Opzioni → Esporta JSON), salvato dove scegli tu. Per
+cancellarli usa Opzioni → Reset dati locali, disinstalla l'app oppure usa
+**Impostazioni → App → OffSwitch → Spazio di archiviazione → Cancella dati**.
+
+## Minori
+
+OffSwitch è pensata per persone che lavorano e non si rivolge ai minori.
+
+## Modifiche
+
+Se l'app cambierà il modo in cui tratta i dati, questa informativa sarà aggiornata prima della pubblicazione della nuova versione.
 
 ---
 
-# Privacy Policy – OffSwitch (English)
+# OffSwitch privacy policy
 
-**Last updated:** December 17, 2026
+Last updated: December 26, 2026
 
-This privacy policy describes how the **OffSwitch** Android application ("the App"), developed by **Antonio Argentieri**, handles user data.
+Data controller: Antonio Argentieri — contact: antonioarg_dev@outlook.it
 
-## 1. 100% Local Architecture & No Data Collection
-OffSwitch is built on a *privacy-first* approach and operates **entirely locally** on the user's device.
-- No account registration or login is required.
-- We do not use external servers, proprietary cloud storage, or artificial intelligence systems.
-- We do not collect, transmit, sell, or share personal or usage data with third parties.
+## In short
 
-## 2. Data Stored on the Device
-The following data is created and stored exclusively in the local database on the user's phone (and can be manually exported or deleted by the user at any time via the local backup feature or by uninstalling the App):
-- Work schedules and time budgets set by the user.
-- List of apps selected for the Notification Shield and related filter rules.
-- Personal activities, shutdown rituals, and parked thoughts entered by the user.
+OffSwitch runs on your phone. It needs no OffSwitch account, has no servers and contains no ads
+or developer analytics. Your days, notes, chosen apps and notifications are not sent to the
+developer, who cannot see them.
 
-## 3. Android Permissions Used
-- **Notification Access (`NotificationListenerService`):** used exclusively locally on the device, upon voluntary activation by the user, to mute or filter work-related notifications during chosen hours. Notification content is processed in real time in temporary memory (RAM) only to apply any filters set by the user and is never saved to disk or sent outside the device.
-- **Alarms and Notifications (`AlarmManager` / `POST_NOTIFICATIONS`):** used to deliver timely end-of-day reminders, extra time summaries, and morning prompts for parked thoughts.
-- **Battery Optimization:** the App may guide the user to check device battery optimization settings to ensure the reliability of scheduled alerts.
+The only external service is Google Play, used for the optional OffSwitch Pro purchase.
 
-## 4. In-App Purchases (OffSwitch Pro)
-Any subscriptions or one-time purchases are processed exclusively through **Google Play Billing**. The developer does not receive or store the user's payment card details.
+## Data stored on your device
 
-## 5. Contact
-For any questions or clarifications regarding this privacy policy, please contact the developer at:
-**antonioarg_dev@outlook.it**
+The app stores in its own private storage:
+
+- your settings: hours, working days, holidays and time off, weekly budget, grace time;
+- the daily log: start and finish times, hours worked and breaks;
+- what you write in the shutdown ritual: things completed, open items and the first step for the
+  next day;
+- the free time activities you add and the ones you pick;
+- the list of apps you mark as work apps.
+
+## Notification access
+
+The notification shield is optional and only works if you give OffSwitch notification access in
+Android settings. Technically this access lets an app receive notifications from every app.
+OffSwitch only uses:
+
+- the name of the app sending the notification;
+- its technical identifier;
+- its type (for example a call or an alarm) and whether it shows an ongoing activity.
+
+As a rule the content of notifications (title, text, sender, attachments) **is not read, stored or
+sent**. The exception is an optional OffSwitch Pro feature, the filters for "mixed" apps: only if you
+turn it on, OffSwitch compares the title and text of notifications from the apps you chose with the
+people and words you wrote. The comparison happens on the phone, in memory: the text is not stored
+or sent. The people and words you write stay on your phone.
+The technical identifiers of snoozed notifications stay on your phone and are only used to bring
+them back. You can revoke access at any time in Android settings.
+
+## Purchases (OffSwitch Pro)
+
+Purchases are handled by Google Play. For this the app includes the Google Play Billing library,
+which requires Internet access permission and may send Google technical data about how purchases
+work. You pay through Google: OffSwitch does not receive your card or other payment details. The
+app only stores on your phone that Pro is active. Google's processing is covered by
+[its privacy policy](https://policies.google.com/privacy).
+
+## List of installed apps
+
+So that you can choose your work apps, OffSwitch reads the list of apps that can be launched on
+your phone. The list is not stored or sent: only the apps you select are saved.
+
+## Other permissions
+
+- **Notifications:** to tell you when it is time to switch off.
+- **Exact alarms:** to send reminders at the right time.
+- **Run at startup:** to schedule reminders again after a restart.
+- **Internet, network state and billing:** required by the Google Play Billing library.
+- **Background work and wake lock:** required by the Android libraries behind the widget.
+
+## Sharing, backup and deletion
+
+OffSwitch does not sell your data and does not send what you record in the app to third parties.
+
+Automatic cloud backup is turned off. If you move to a new phone with the Android or manufacturer
+transfer tool, the app data may be copied to the new device.
+
+You can export your data to a file (Options → Export JSON), saved wherever you choose. To delete
+it use Options → Erase local data, uninstall the app or use
+**Settings → Apps → OffSwitch → Storage → Clear data**.
+
+## Children
+
+OffSwitch is designed for working people and is not directed at children.
+
+## Changes
+
+If the app changes how it handles data, this policy will be
+updated before the new version is released.
